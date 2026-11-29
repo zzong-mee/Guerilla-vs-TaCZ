@@ -18,20 +18,20 @@ repositories {
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
     // Required local development dependency; never bundled.
     if (!file('libs/tacz-dev.jar').isFile()) {
         throw new GradleException('Place TaCZ Refabricated in libs/tacz-dev.jar before building.')
     }
-    modCompileOnly files('libs/tacz-dev.jar')
+    compileOnly files('libs/tacz-dev.jar')
 }
 
 loom {
     splitEnvironmentSourceSets()
     mods {
-        guerilla_vs_tacz {
+        tacz_guerilla {
             sourceSet sourceSets.main
             sourceSet sourceSets.client
         }
