@@ -1,4 +1,5 @@
 {
   "itemGroup.tacz_guerilla.main": "Guerilla vs TaCZ",
-  "entity.tacz_guerilla.guerrilla_rifleman": "Guerrilla Rifleman"
+  "entity.tacz_guerilla.guerrilla_rifleman": "Guerrilla Rifleman",
+  "item.tacz_guerilla.guerrilla_rifleman_spawn_egg": "Guerrilla Rifleman Spawn Egg"
 }
