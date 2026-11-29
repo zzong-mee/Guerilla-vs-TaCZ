@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "tacz_guerilla",
+  "version": "${version}",
+  "name": "Guerilla vs TaCZ",
+  "description": "A military combat expansion for TaCZ Refabricated.",
+  "authors": ["zzong-mee"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.taczguerilla.GuerillaVsTacz"],
+    "client": ["com.taczguerilla.client.GuerillaVsTaczClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "tacz": ">=1.1.8"
+  },
+  "suggests": {
+    "forgeconfigapiport": ">=26.3.0"
+  }
+}
