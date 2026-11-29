@@ -21,11 +21,11 @@ dependencies {
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-    // Optional compile-time TaCZ integration: place your legally acquired JAR
-    // in libs/tacz-dev.jar, then re-run Gradle. This is not a runtime bundle.
-    if (file('libs/tacz-dev.jar').isFile()) {
-        modCompileOnly files('libs/tacz-dev.jar')
+    // Required local development dependency; never bundled.
+    if (!file('libs/tacz-dev.jar').isFile()) {
+        throw new GradleException('Place TaCZ Refabricated in libs/tacz-dev.jar before building.')
     }
+    modCompileOnly files('libs/tacz-dev.jar')
 }
 
 loom {
